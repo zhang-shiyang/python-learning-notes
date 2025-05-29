@@ -251,5 +251,55 @@
 # print(alist[::-3])
 # print(alist[::-5])
 
-alist = [1, 2, 3, 4]
-print(alist[100:200])
+# alist = [1, 2, 3, 4]
+# print(alist[100:200])
+
+# alist = [1, 2, 3, 4]
+# for i in alist:
+#     print(i)
+
+# alist = [1, 2, 3, 4]
+# for i in range(0, len(alist)):
+#     print(alist[i])
+
+# alist = [1,2,3,4]
+# i = 0
+# while i < len(alist):
+#     print(alist[i])
+#     i += 1
+
+# alist = [1,2,3,4]
+# alist.append('hello')
+# print(alist)
+
+# alist = [1,2,3,4]
+# alist.insert(1, 'hello')
+# print(alist)
+
+# alist = [1,2,3,4]
+# print(2 in alist)
+# print(10 in alist)
+
+# alist = [1,2,3,4]
+# print(alist.index(2))
+# print(alist.index(4))
+
+# alist = [1,2,3,4]
+# alist.remove(2)
+# print(alist)
+
+# alist = [1,2,3,4]
+# blist = [5,6,7]
+# print(alist + blist)
+
+# alist = [1, 2, 3, 4]
+# blist = [5, 6, 7]
+# alist.extend(blist)
+# print(alist)
+# print(blist)
+
+# def getPoint():
+#     return 10, 20
+#
+# result = getPoint()
+# print(type(result))
